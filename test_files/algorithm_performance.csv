@@ -1,0 +1,9 @@
+Algorithm,Accuracy (%),Precision (%),Recall (%),Training Time (s),Parameter Count
+Logistic Regression,82.3,81.5,80.2,1.8,12
+Decision Tree,78.4,76.9,80.1,0.9,24
+Random Forest,86.7,85.2,88.3,5.4,480
+Support Vector Machine,84.1,83.7,82.9,7.3,33
+Neural Network,91.6,90.5,93.1,15.2,10800
+K-Nearest Neighbors,80.2,78.4,77.9,0.5,8
+Naive Bayes,75.6,74.8,72.3,0.4,9
+Gradient Boosting,89.7,88.2,90.5,8.6,970

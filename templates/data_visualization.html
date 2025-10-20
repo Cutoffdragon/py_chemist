@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+    <div id="data-head"></div>
+    <div id="data-graph-form">
+        <form action="/graph" method="post" id="graph-query">
+            <label for="type">Graph Type:</label>
+            <select name="type" >
+                <option value="scatterplot">Scatterplot</option>
+                <option value="lineplot">Lineplot</option>
+                <option value="histplot">Histplot</option>
+                <option value="boxplot">Boxplot</option>
+                <option value="barplot">Barplot</option>
+            </select>
+            <input type="submit" value="Generate Graph">
+        </form>
+    </div>
+{% endblock %}

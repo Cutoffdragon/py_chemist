@@ -6,4 +6,9 @@
 
 {% block body %}
     <h1>Welcome to PyChemist!</h1>
+    <h2>Enter a CSV file in the form below:</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".csv" required>
+        <input type="submit" value="Upload CSV">
+    </form>
 {% endblock %}
